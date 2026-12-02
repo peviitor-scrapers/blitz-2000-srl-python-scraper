@@ -1,0 +1,10 @@
+{
+  "id": "12349323",
+  "company": "BLITZ 2000 S.R.L.",
+  "brand": "BLITZ",
+  "status": "inactiv",
+  "location": ["București"],
+  "website": ["https://www.blitz.ro"],
+  "career": [],
+  "scraperFile": "https://github.com/peviitor-scrapers/blitz-2000-srl-python-scraper/actions/workflows/job-seeker-ro-spider.yml"
+}

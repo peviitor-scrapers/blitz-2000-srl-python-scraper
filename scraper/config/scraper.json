@@ -1,0 +1,14 @@
+{
+  "source": "bestjobs",
+  "sourceUrl": "https://www.bestjobs.eu/company-profile/blitz",
+  "jobUrlTemplate": "https://www.bestjobs.eu/loc-de-munca/{}",
+  "apiBase": "https://api.peviitor.ro/v1",
+  "jobDetailsPrefix": "https://www.bestjobs.eu/loc-de-munca/",
+  "jobDetailsPrefixes": [
+    "https://www.bestjobs.eu/loc-de-munca/",
+    "https://www.bestjobs.ro/loc-de-munca/"
+  ],
+  "maxAgeDays": 180,
+  "expiredMarkers": [],
+  "userAgent": "blitz-2000-srl-python-scraper"
+}
