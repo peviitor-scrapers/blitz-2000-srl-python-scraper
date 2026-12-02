@@ -28,7 +28,7 @@ jobs:
           required = [
               'README.md', 'LICENSE', 'CODE_OF_CONDUCT.md', 'CONTRIBUTING.md',
               'SECURITY.md', 'CHANGELOG.md', 'requirements.txt',
-              'scraper/__init__.py', 'scraper/index.py', 'scraper/anaf.py',
+              'scraper/__init__.py', 'scraper/index.py', 'scraper/bestjobs.py',
               'scraper/api.py', 'scraper/job_validator.py', 'scraper/validate_jobs.py',
               'scraper/markdown_generator.py', 'scraper/config/company.json',
               'scraper/config/scraper.json', 'docs/index.html', 'docs/jobs.md',
